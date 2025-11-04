@@ -1,0 +1,3 @@
+
+## References:
+1. https://www.atlassian.com/agile/scrum/retrospectives
